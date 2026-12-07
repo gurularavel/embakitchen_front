@@ -33,7 +33,7 @@ const socialContacts: Readonly<
 > = {
   light: {
     whatsapp: {
-      href: 'https://web.whatsapp.com',
+      href: 'https://wa.me/994552038140',
       icon: renderSocialContactsIcon('whatsapp', 'light'),
     },
     facebook: {
@@ -51,7 +51,7 @@ const socialContacts: Readonly<
   },
   dark: {
     whatsapp: {
-      href: 'https://web.whatsapp.com',
+      href: 'https://wa.me/994552038140',
       icon: renderSocialContactsIcon('whatsapp', 'dark'),
     },
     facebook: {
