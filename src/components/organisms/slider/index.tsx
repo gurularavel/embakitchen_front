@@ -176,17 +176,20 @@ function Main(): React.ReactElement {
           <SwiperSlide key={item.id}>
             <Image
               src={item.image.original_url}
-              alt={item.title}
+              alt={typeof item.title === 'string' && item.title ? item.title : 'Embakitchen'}
               className={mainSliderStyles.img}
               fill
             />
 
             <div className={mainSliderStyles.surface}>
               <div className={mainSliderStyles.overlay}>
+                {/* Slider text is optional in admin; keep the block for layout */}
                 <h3 className={mainSliderStyles.text}>
-                  <span className={mainSliderStyles.textTop}>{item.title}</span>
+                  <span className={mainSliderStyles.textTop}>
+                    {typeof item.title === 'string' ? item.title : ''}
+                  </span>
                   <span className={mainSliderStyles.textBottom}>
-                    {item.excerpt}
+                    {typeof item.excerpt === 'string' ? item.excerpt : ''}
                   </span>
                 </h3>
 
